@@ -1,6 +1,6 @@
 ### Seja bem-vindo(a) à Wiki do projeto de Desenvolvimento de Sistemas I!
 
-Projeto Imóveis no Metaverso
+Projeto: Imóveis no Metaverso
 
 * Alunos: Giovanna Micher Santana, Gustavo Augusto Alves Pivatto, Isabela Abreu Comelli e Pedro Henrique Wege Barbosa.
 * TIA: 32222688, 32223935, 32212161, 32213387.
