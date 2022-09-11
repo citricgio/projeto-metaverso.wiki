@@ -50,6 +50,7 @@ Para o desenvolvimento, seria utilizado HTML, CSS e JavaScript (e bibliotecas qu
 ![Canvas-Projeto-Imóveis-Metaverso](https://user-images.githubusercontent.com/111765178/186744087-d0c136f7-f020-43b1-971f-6514cbe75e38.png)
 
 ### Diagrama de Classes - UML (11/09):
-![](file:///C:/Users/Giovanna%20Micher/Desktop/Mackenzie/segundo-semestre/DESENV-SISTEMAS-I/ProjetoImoveisMetaverso-DiagramaDeClasses.pdf)
+![ProjetoImoveisMetaverso drawio](https://user-images.githubusercontent.com/111765178/189550848-e997ae8c-11fd-4505-b70d-d0e960dcd213.png)
+
 
 
