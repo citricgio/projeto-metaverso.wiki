@@ -52,5 +52,6 @@ Para o desenvolvimento, seria utilizado HTML, CSS e JavaScript (e bibliotecas qu
 ### Diagrama de Classes - UML (11/09):
 ![ProjetoImoveisMetaverso drawio](https://user-images.githubusercontent.com/111765178/189550848-e997ae8c-11fd-4505-b70d-d0e960dcd213.png)
 
-
+### Diagrama de Casos de Uso (25/09):
+![DiagramaCasodeUso METAVERSO](https://user-images.githubusercontent.com/111765178/192126467-2dae7cc2-95e5-4408-961a-85e495db821a.jpeg)
 
