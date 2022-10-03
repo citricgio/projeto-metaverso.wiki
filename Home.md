@@ -55,3 +55,5 @@ Para o desenvolvimento, seria utilizado HTML, CSS e JavaScript (e bibliotecas qu
 ### Diagrama de Casos de Uso (25/09):
 ![DiagramaCasodeUso METAVERSO](https://user-images.githubusercontent.com/111765178/192126467-2dae7cc2-95e5-4408-961a-85e495db821a.jpeg)
 
+### Especificação de Casos de Uso (2/10):
+https://docs.google.com/spreadsheets/d/1FBg3MKVyJ7RNuu2QOG70oERZ-yIluNvv/edit?usp=sharing&ouid=102638989369593503217&rtpof=true&sd=true
