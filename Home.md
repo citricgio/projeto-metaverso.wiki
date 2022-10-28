@@ -57,3 +57,6 @@ Para o desenvolvimento, seria utilizado HTML, CSS e JavaScript (e bibliotecas qu
 
 ### Especificação de Casos de Uso (2/10):
 https://docs.google.com/spreadsheets/d/1FBg3MKVyJ7RNuu2QOG70oERZ-yIluNvv/edit?usp=sharing&ouid=102638989369593503217&rtpof=true&sd=true
+
+### Diagrama de Sequência (28/10):
+![Diagrama de Sequência - Página 1](https://user-images.githubusercontent.com/111765178/198739088-6083569f-8ad9-4c05-856a-0fee2a80f972.png)
