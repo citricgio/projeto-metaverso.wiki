@@ -60,3 +60,10 @@ https://docs.google.com/spreadsheets/d/1FBg3MKVyJ7RNuu2QOG70oERZ-yIluNvv/edit?us
 
 ### Diagrama de Sequência (28/10):
 ![Diagrama de Sequência - Página 1](https://user-images.githubusercontent.com/111765178/198739088-6083569f-8ad9-4c05-856a-0fee2a80f972.png)
+
+## Diagrama de Classes de Projeto (23/11):
+![Diagrama de Projeto DS (1)](https://user-images.githubusercontent.com/111765178/203580757-d0dcd01e-b2b7-4b93-9932-6174a1cd9b5f.png)
+
+## Digrama de Sequência Detalhado (23/11):
+![Diagrama de Sequência Detalhado - Página 1 (1)](https://user-images.githubusercontent.com/111765178/203580950-5d6a900e-4069-41e7-bbe0-25924a4b8f00.png)
+
